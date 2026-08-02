@@ -1,0 +1,34 @@
+# Dependências (A pasta mais pesada que NÃO deve ir pro GitHub)
+node_modules
+.pnp
+.pnp.js
+
+# Produção (Arquivos finais gerados ao fazer o build)
+dist
+dist-ssr
+
+# Variáveis de Ambiente e Segredos (Segurança)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos de editores e sistemas operacionais (Cache do VS Code, Mac, Windows)
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
